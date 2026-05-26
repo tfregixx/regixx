@@ -8,14 +8,13 @@
 
 ## 🧠 About Me
 
-I’m passionate about building **practical AI systems, data-driven applications, and advanced analytical tools**.
+I’m passionate about building **AI systems that solve real-world problems**, combining:
 
-Currently focused on:
-- Generative AI (LLMs, RAG systems, Voice AI)
-- Topological Data Analysis (TDA) & advanced data modeling
-- Scalable AI system design
+- Generative AI (LLMs, RAG systems)
+- Data intelligence (TDA, analytics)
+- Scalable system design  
 
-I enjoy turning complex concepts into **working, impactful systems**.
+I focus on turning **complex ideas into working products**, not just experiments.
 
 ---
 
@@ -29,7 +28,7 @@ LLMs · RAG · LangChain · Hugging Face · Ollama
 Semantic Search · NLP · Voice AI (STT/TTS)
 
 ### 📊 Data & TDA
-Data Analysis · Topological Data Analysis (TDA)  
+Topological Data Analysis (TDA)  
 Persistent Homology · Simplicial Complexes  
 Pandas · NumPy · Data Visualization  
 
@@ -46,52 +45,57 @@ ChromaDB
 
 ## 🚀 Featured Projects
 
-### 🧠 Offline AI Knowledge Assistant (RAG System)
-- Fully offline AI system with semantic search
-- Private document Q&A using local LLM
-- Persistent knowledge storage  
+### 🧠 ChatDOCAI – Offline RAG AI Assistant
+🔗 https://github.com/tfregixx/ChatDOCAI  
+
+A privacy-first RAG system that allows users to:
+- Chat with their own documents  
+- Retrieve accurate, context-aware answers  
+- Run fully offline using local LLMs  
 
 🔧 Tech: Python, LangChain, ChromaDB, Ollama  
+
+💡 *Demonstrates real-world GenAI system design and architecture*
 
 ---
 
 ### 🧮 Persistent Homology Analyzer (TDA)
-🔗 https://github.com/tfregixx/Persistent-Homology-Analyzer-Topological-Data-Analysis-TDA-
+🔗 https://github.com/tfregixx/Persistent-Homology-Analyzer-Topological-Data-Analysis-TDA-  
 
-- Built a Topological Data Analysis system to extract shape-based features from data  
-- Implemented persistent homology to analyze data structures across multiple scales  
-- Useful for identifying hidden patterns in complex datasets  
+- Extracts topological features from complex datasets  
+- Tracks patterns across multiple scales  
+- Identifies hidden structures in data  
 
-🔧 Tech: Python, TDA concepts  
+🔧 Tech: Python  
 
-💡 *Demonstrates strong mathematical + analytical foundations for advanced AI systems*
+💡 *Advanced mathematical foundation for AI/data modeling*
 
 ---
 
 ### 🔗 Simplicial Mapping Analyzer
-🔗 https://github.com/tfregixx/Simplicial-Mapping-Analyzer
+🔗 https://github.com/tfregixx/Simplicial-Mapping-Analyzer  
 
-- Developed a tool to analyze relationships using simplicial complexes  
-- Modeled higher-dimensional data interactions beyond traditional graphs  
-- Applied topology concepts to understand structure in complex datasets  
+- Models high-dimensional relationships using simplicial complexes  
+- Extends beyond traditional graph-based analysis  
+- Captures complex structural interactions  
 
 🔧 Tech: Python  
 
-💡 *Shows ability to work with advanced mathematical representations of data*
+💡 *Demonstrates deep understanding of data geometry*
 
 ---
 
 ### ⚡ Distributed Word Count (Mini MapReduce)
-- Master-worker distributed system  
-- Parallel processing across nodes (~2× faster performance)  
+- Built a master-worker distributed system  
+- Parallel processing across nodes (~2× faster than single-thread)  
 
 🔧 Tech: Python, Flask  
 
 ---
 
 ### 🎙 AI Memory Keeper
-- Voice-enabled journaling system  
-- Mood tracking + data persistence  
+- Voice-to-text journaling app  
+- Mood tracking and data storage  
 
 🔧 Tech: React, Node.js  
 
@@ -99,35 +103,36 @@ ChromaDB
 
 ### 🎨 AI Character Generator
 - Generate images from text prompts  
-- Stable Diffusion integration  
+- Uses Stable Diffusion  
 
 🔧 Tech: Python, React  
 
 ---
 
 ### 🌫 Air Quality Monitoring System
-- IoT + AI forecasting system  
-- Real-time alerts and monitoring  
+- IoT-based environmental monitoring  
+- Forecasting and alert system  
 
 🔧 Tech: Raspberry Pi, Python  
 
 ---
 
-## 📊 Why My Projects Stand Out
+## 📊 What Sets Me Apart
 
-- ✅ Real-world AI systems (RAG, Voice AI)
-- ✅ Advanced data techniques (TDA, persistent homology)
-- ✅ Systems thinking (distributed computing)
-- ✅ Full-stack + AI integration
+✅ Real-world AI systems (RAG, Voice AI)  
+✅ Advanced data modeling (TDA, topology)  
+✅ Distributed system design  
+✅ Full-stack + AI integration  
+✅ Strong problem-solving mindset  
 
 ---
 
 ## 📈 Current Focus
 
-- Advanced **RAG architectures**
+- Advanced **RAG pipelines**
 - **Multi-agent AI systems**
 - **AI + TDA integration**
-- Performance optimization for AI systems  
+- Scalable AI architectures  
 
 ---
 
@@ -141,7 +146,7 @@ ChromaDB
 
 ## 📊 GitHub Stats
 
-https://github-readme-stats.vercel.app/api?username=tfregixx&show_icons=true&theme=default
+https://github-readme-stats.vercel.app/api?username=tfregixx&show_icons=true&theme=default  
 
 ---
 
